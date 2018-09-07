@@ -1,1 +1,1 @@
-<svg>Hello World</svg>
+<svg>Hell<i>o</i> World</svg>
