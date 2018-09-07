@@ -1,1 +1,1 @@
-<svg>Hell<i id=alert();>o</i> World</svg>
+<svg>Hell<i class="x">o</i> World</svg>
