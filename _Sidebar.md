@@ -1,0 +1,1 @@
+<svg>Hello World</svg>
