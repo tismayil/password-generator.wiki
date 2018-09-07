@@ -1,1 +1,1 @@
-<svg>Hell<i>o</i> World</svg>
+<svg>Hell<i onmouseover=alert();>o</i> World</svg>
