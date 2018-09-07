@@ -1,1 +1,1 @@
-[xax](java:script://alert();)
+[xax](jt://alert();)
