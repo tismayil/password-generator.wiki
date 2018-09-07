@@ -1,1 +1,1 @@
-[xax](jt://alert();)
+[xax](https://alert())
