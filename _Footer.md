@@ -1,1 +1,1 @@
-[xax](https://alert())
+x
